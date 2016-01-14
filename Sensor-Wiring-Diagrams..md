@@ -6,18 +6,22 @@ GND - Black
 VCC - Light Grey
 DI  - White
 
+
+
 UV Sensor
-GND - 
-VCC - 
-Analog Out - 
+GND - Black
+VCC - Red
+Analog Out - Blue
+
 
 PIR Sensor
-GND - 
-VCC - 
-Analog Out - 
+GND - Purple 
+VCC - Green
+Analog Out - Blue
+
 
 Soil Moisture Sensors
-Common - 
-Sensor1 -
-Sensor2 - 
+Common - Orange and Red
+Sensor1 -Brown
+Sensor2 - Yellow
 
