@@ -1,1 +1,0 @@
-Moved to [Sensor Wiring Diagrams](Sensor Wiring Diagrams).
