@@ -24,3 +24,8 @@ Common - Orange and Red
 Sensor1 -Brown  
 Sensor2 - Yellow  
 ![](https://github.com/CCHS-Melbourne/ESPlant/raw/master/Photos/Build/2016-01-14%2023.12.10.jpg)  
+
+External Temperature Sensor  
+GND - Grey  
+VCC - Red  
+Digital Out - Yellow   
