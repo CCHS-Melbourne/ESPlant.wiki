@@ -5,7 +5,7 @@ WS2812B LED Ring
 GND - Black  
 VCC - Light Grey  
 DI  - White  
-![](https://raw.githubusercontent.com/CCHS-Melbourne/ESPlant/master/Photos/Build/2016-01-10%2016.21.15%20HDR.jpg)  
+![](https://raw.githubusercontent.com/CCHS-Melbourne/ESPlant/blob/master/Photos/Build/2016-01-10%2016.21.15%20HDR.jpg)  
 
 UV Sensor  
 GND - Black  
