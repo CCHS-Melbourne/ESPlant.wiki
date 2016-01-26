@@ -32,4 +32,4 @@ External Temperature Sensor
 GND - Grey  
 VCC - Red  
 Digital Out - Yellow   
-![](https://raw.githubusercontent.com/CCHS-Melbourne/ESPlant/master/Photos/Assembly/2016-01-25%2001.12.28.jpg)  
+![](https://raw.githubusercontent.com/CCHS-Melbourne/ESPlant/master/Photos/Assembly/2016-01-25%2001.13.28.jpg)  
