@@ -1,4 +1,4 @@
-Step 1: What's in your pack.  
+So what's in your pack?  
 ![](https://github.com/CCHS-Melbourne/ESPlant/raw/master/Photos/Assembly/2016-01-25%2001.05.23.jpg)  
 Included in your pack are the following:  
 1x Solar Panel.  
