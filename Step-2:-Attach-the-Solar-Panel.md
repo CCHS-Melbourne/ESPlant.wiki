@@ -1,4 +1,4 @@
-Step 2: Your screwdriver and attaching your Solar Panel.  
+Your screwdriver, your battery and attaching your Solar Panel.  
 ![](https://github.com/CCHS-Melbourne/ESPlant/raw/master/Photos/Assembly/2016-01-25%2001.06.55.jpg)  
 Unscrew your screwdriver to get to the small flat head.  
   
