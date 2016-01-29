@@ -1,5 +1,5 @@
 So what's in your pack?  
-![](https://github.com/CCHS-Melbourne/ESPlant/raw/master/Photos/Assembly/2016-01-25%2001.05.23.jpg)  
+![](https://dl.dropboxusercontent.com/u/22882311/ESPlant/Assembly/2016-01-25%2001.05.23.jpg)  
 Included in your pack are the following:  
 1x Solar Panel.  
 1x Micro USB Cable.  
