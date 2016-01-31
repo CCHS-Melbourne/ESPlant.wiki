@@ -1,6 +1,6 @@
-Both the Temperature sensor and PIR use 3 pin plugs that must be attached.  
+Both the External temperature sensor and PIR use 3 pin plugs that must be attached.  
 
-The temperature sensor pin colours should follow this pattern.  
+The external temperature sensor pin colours should follow this pattern.  
 ![](https://dl.dropboxusercontent.com/u/22882311/ESPlant/Assembly/2016-01-25%2001.13.28.jpg)  
 
 Then press the 3 pin plug into the ESPlant board.  
