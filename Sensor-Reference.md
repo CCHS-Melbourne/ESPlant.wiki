@@ -2,7 +2,7 @@ This page Outlines a list of sensors and their colour coded wiring diagrams.
 
 # WS2812B LED Ring  
 
-## WS2812B LED Ring  
+## Wiring
 GND - Black  
 VCC - Light Grey  
 DI  - White  
