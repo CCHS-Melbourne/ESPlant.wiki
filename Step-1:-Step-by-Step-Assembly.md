@@ -3,7 +3,7 @@ So what's in your pack?
 Included in your pack are the following:  
 1x Solar Panel.  
 1x Micro USB Cable.  
-1x 880mA Battery.  
+1x 880mAh Battery.  
 1x Battery Box.  
 1x Screwdriver keychain.  
 1x External Temperature Sensor.  
@@ -14,3 +14,5 @@ Included in your pack are the following:
 1x UV Sensor.  
 2x Soil Moisture Sensors and Cables.  
 1x ESPlant Board.  
+
+Proceed to step 2! (links are on the right hand side)
