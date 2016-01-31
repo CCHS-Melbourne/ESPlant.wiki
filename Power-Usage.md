@@ -18,7 +18,7 @@ If your ESP8266 uses sleep mode then you'll probably see that the battery charge
 
 # Battery
 
-**Always use 'protected type' 16340 size 3.7V Lithium Ion cells with the ESPlant. Always place the batteries in a protective case when transporting them or putting them somewhere that the board might short out.
+**Always use 'protected type' 16340 size 3.7V Lithium Ion cells with the ESPlant. Always place the batteries in a protective case when transporting them or putting them somewhere that the board might short out.**
 
 The supplied batteries are nominally 850mAh capacity. Closer to 600mAh when measured at a constant 200mA draw.
 
