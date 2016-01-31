@@ -40,6 +40,12 @@ This power graph shows 36 hours of logging the input and internal 3.3V voltages 
 
 ... this was on very overcast days with the solar panel mounted facing east in a window that gets 3-4 hours of sun at most, so quite non-ideal conditions.
 
-![windowsill](https://cloud.githubusercontent.com/assets/205573/12705744/83cbb7e2-c8ca-11e5-86a0-2ba1175b8012.jpg)
+<img src="https://cloud.githubusercontent.com/assets/205573/12705744/83cbb7e2-c8ca-11e5-86a0-2ba1175b8012.jpg" alt="Windowsill" width="400">
 
 (Cat not connected to circuit.)
+
+# Hardware power droop bug
+
+Unfortunately there is a bug in current board revisions where the 3.3V output can droop if the solar panel voltage is mediocre (usually in dim overcast light it becomes a problem, no problem in darkness or bright light.)
+
+More details in this Issue: https://github.com/CCHS-Melbourne/ESPlant/issues/4
