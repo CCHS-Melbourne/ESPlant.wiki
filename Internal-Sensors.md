@@ -1,4 +1,4 @@
-The ESP8266 has two onboard sensors:
+The ESP8266 has two onboard sensors (accelerometer, temp/humidity/barometric pressure), plus an ADC (STM32 based) and an onboard LED:
 
 <img src="https://cloud.githubusercontent.com/assets/205573/12705352/7593cd0a-c8c4-11e5-8023-05efdd72d2a2.jpg" alt="ESP8266 Board" width="400" >
 
