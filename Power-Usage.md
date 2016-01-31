@@ -12,6 +12,10 @@ The "open circuit" voltage (bright sun, no current flowing) is 7V. As you draw c
 
 (The second line on the graph is the total power output, which is interesting but less useful for us as we don't have a high efficiency power regulator that can use excess voltage above 4.2V.)
 
+Whenever the solar voltage is above 4.2V, the battery will charge. The battery charger will automatically draw less current if it's necessary to keep the solar voltage high enough for charging.
+
+If your ESP8266 uses sleep mode then you'll probably see that the battery charges while in sleep mode, but will temporarily stop charging when it wakes up (as there's no longer enough solar power for both ESP8266 and charger.)
+
 # Battery
 
 **Always use 'protected type' 16340 size 3.7V Lithium Ion cells with the ESPlant. Always place the batteries in a protective case when transporting them or putting them somewhere that the board might short out.
