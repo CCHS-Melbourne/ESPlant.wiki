@@ -51,4 +51,4 @@ The external temperature sensor is a [DS18B20 "One Wire"](https://www.maximinteg
 GND - Grey  
 VCC - Red  
 Digital Out - Yellow   
-![](https://dl.dropboxusercontent.com/u/22882311/ESPlant/Assembly/2016-01-25%2001.13.28.jpg)  
+![](https://dl.dropboxusercontent.com/u/22882311/ESPlant/Assembly/2016-01-31%2022.29.38.jpg)  
