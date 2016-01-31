@@ -8,7 +8,7 @@ WS2812Bs (sometimes called "NeoPixels") are individually programmable RGB LEDs. 
 GND - Black  
 VCC - Light Grey  
 DI  - White  
-![](https://dl.dropboxusercontent.com/u/22882311/ESPlant/Assembly/2016-01-10%2016.21.15%20HDR.jpg)  
+![](https://dl.dropboxusercontent.com/u/22882311/ESPlant/Assembly/2016-01-31%2022.48.57.jpg)  
 
 
 # UV Sensor  
