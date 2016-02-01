@@ -1,3 +1,7 @@
+If the steps below don't help, also try the [Issues list](https://github.com/CCHS-Melbourne/ESPlant/issues) to see which issues are already known. If that doesn't help, please consider opening an issue.
+
+If you find a solution that you think that other people will find useful, please add it to this wiki!
+
 # Power Switch
 
 **This is a common unexpected problem**. Make sure the power switch (next to the battery) is ON. If the power switch is off, nothing will happen except for the charging LEDs (the charger is powered even when everything else is off). 
