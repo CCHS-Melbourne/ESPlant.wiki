@@ -31,8 +31,16 @@ The useful voltage range of the battery for ESPlant is down to about 3.6V (3.4-3
 # Power Consumption
 
 * When connected to WiFi, power consumption is about 70mA. You can use low power modes to reduce this while remaining connected to the WiFi.
-* When in deep sleep, power consumption is about 0.9mA. Unfortunate the ESP can't do anything in deep sleep, when it restarts it is almost the same as a full reset. To go into deep sleep, use the ESP.deepSleep(usecs) function. ie to sleep for 5 minutes:
-  > ESP.deepSleep(5 * 60 * 1000 * 1000);
+
+# Deep Sleep
+
+When the ESP is in deep sleep, power consumption for the whole board is about 0.9mA.
+
+Unfortunate the ESP can't do anything in deep sleep, when it restarts it is almost the same as a full reset.
+
+To go into deep sleep, use the ESP.deepSleep(usecs) function. ie to sleep for 5 minutes:
+
+> ESP.deepSleep(5 * 60 * 1000 * 1000);
 
 This power graph shows 36 hours of logging the input and internal 3.3V voltages of the ESPlant (on solar), waking up from deep sleep every 5 minutes to connect to the WiFi and uploading some data via HTTP:
 
