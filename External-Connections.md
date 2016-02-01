@@ -21,12 +21,15 @@ Both sides of the board have power connections marked +VSens. This is a configur
 
 The +VSens trigger is connected to GPIO 14. It is *active low* so use the following lines to power on:
 
-> pinMode(14, OUTPUT);
-> digitalWrite(14, LOW);
+```
+pinMode(14, OUTPUT);
+digitalWrite(14, LOW);
+```
 
 And to power off
-
-> digitalWrite(14, HIGH);
+```
+digitalWrite(14, HIGH);
+```
 
 ... VSens is powered down by default.
 
