@@ -1,6 +1,6 @@
 # Power Switch
 
-**This is a common unexpected problem**. Make sure the power switch (next to the battery) is ON. If the power switch is off, nothing will happen except for the charging LEDs (the charger is powered even when the MCUs are off). 
+**This is a common unexpected problem**. Make sure the power switch (next to the battery) is ON. If the power switch is off, nothing will happen except for the charging LEDs (the charger is powered even when everything else is off). 
 
 # USB/Serial STM32 Firmware
 
