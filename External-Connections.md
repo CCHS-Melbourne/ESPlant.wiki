@@ -114,5 +114,5 @@ The WS2812B output is connected to GPIO 13 on the ESP8266.
 
 ### Wiring Colours
 GND - Black  
-VCC - Light Grey  
-DI  - White  
+DI (GPIO15 on the board) - White  
+VCC (+VSen) - Light Grey  
