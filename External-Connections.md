@@ -15,6 +15,21 @@ External connections to sensors and power.
 * [PIR Sensor](#pir-sensor)
 * [WS2812B LED ring](#ws2812b-led-ring)
 
+# +VSens Power
+
+Both sides of the board have power connections marked +VSens. This is a configurable 3.3V power rail for sensors. You can power down VSens from software to save power, then enable it to read values.
+
+The +VSens trigger is connected to GPIO 14. It is *active low* so use the following lines to power on:
+
+> pinMode(14, OUTPUT);
+> digitalWrite(14, LOW);
+
+And to power off
+
+> digitalWrite(14, HIGH);
+
+... VSens is powered down by default.
+
 # Left Side (top to bottom)
 
 ## Micro USB Socket
