@@ -31,7 +31,7 @@ And to power off
 digitalWrite(14, HIGH);
 ```
 
-... VSens is powered down by default.
+... VSens is powered off by default.
 
 # Left Side (top to bottom)
 
