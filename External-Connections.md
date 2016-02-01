@@ -84,11 +84,13 @@ Analog Out - Blue
 <img src="https://dl.dropboxusercontent.com/u/22882311/ESPlant/Assembly/2016-01-31%2022.29.38.jpg" alt="External temp sensor" width="400" >
 
 The external temperature sensor is a [DS18B20 "One Wire"](https://www.maximintegrated.com/en/products/analog/sensors-and-sensor-interface/DS1820.html) temperature sensor. There is lots of documentation on using this sensor with Arduino, that can be applied on ESP8266.
+If you are testing temperature, please hold the sensor for about 1mn and be patient as your hand temperature goes through the metal to the sensor (it's not instant).
 
 ## Wiring
 GND - Grey  
-VCC - Red  
-Digital Out - Yellow   
+Digital Out (GPIO 12)- Yellow   
+VCC (+VSen) - Red  
+
 
 ## PIR Sensor  
 
