@@ -20,7 +20,7 @@ If you're after assembly instructions, start from Step 1 on the list.
 * Josh Stewart - TBA  
 
 ### LinuxCNC for fun and profit - now with deadly lasers!  
-* Alastair D'Silva - TBA  
+* Alastair D'Silva - [Linuxcnc for fun and profit](http://www.slideshare.net/AlastairDSilva/linuxcnc-for-fun-profit)  
 
 ### Hardware projects using eChronos and IwIP: toward high-assurance IoT  
 * Sebastian Holzapfel - [eChronos & lwIP](http://sebholzapfel.com/static/echronos-lwip-slides)  
