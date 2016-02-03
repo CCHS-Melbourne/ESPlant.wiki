@@ -17,6 +17,6 @@ Open source car engine management -
 LinuxCNC for fun and profit - now with deadly lasers! -  
 * Alastair D'Silva - TBA  
 Hardware projects using eChronos and IwIP: toward high-assurance IoT  
-* Sebastian Holzapfel - TBA  
+* Sebastian Holzapfel - [eChronos & lwIP](http://sebholzapfel.com/static/echronos-lwip-slides)  
 Kerbal space program simulator hardware controller and display  
 * Peter Hardy - [Kerbal Controller Talk](http://hardy.dropbear.id.au/talks/openhardware2016-ksky.pdf)
