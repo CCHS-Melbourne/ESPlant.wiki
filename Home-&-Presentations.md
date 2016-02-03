@@ -10,7 +10,7 @@ Mark Wolfe -
 Pick and Place Machine (live demonstration) -  
 * Jon Oxer - TBA  
 ESP8266 ESPlant (Wi-Fi garden sensors) design and operation -  
-* John Spencer - [Environmental Sensor Platform (https://docs.google.com/presentation/d/10JCf3jLZ6_A0y0vKv2m_F6hE0LxPpwKCpbk9MfOiYnE/pub?start=false&loop=false&delayms=3000)  
+* John Spencer - [Environmental Sensor Platform](https://docs.google.com/presentation/d/10JCf3jLZ6_A0y0vKv2m_F6hE0LxPpwKCpbk9MfOiYnE/pub?start=false&loop=false&delayms=3000)
 * Angus Gratton - [Power supply design/behaviour AND Using a STM as a USB Gateway](http://projectgus.com/talks/lca_esplant)  
 Open source car engine management -  
 * Josh Stewart - TBA  
