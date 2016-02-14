@@ -36,3 +36,13 @@ If the on-board sensors (ADXL345, BME280) don't report, and everything else work
 Using a multimeter, verify that you see approximately 3.3V between the +VSens and GND pins. If you don't then the sensor is not receiving proper power (check VSens GPIO 14 is turned LOW to turn on the power rail).
 
 If the voltage seems OK, or the problem seems to occur only when the sensor is plugged in, then you probably have a faulty sensor.
+
+# MQTT Topics for Sensors
+
+The example sketches show publication of data to specific MQTT topics, like this:
+
+    publish("adc/uv_sensor", kevent.UVSensor);
+
+However, you won't find any data published if you subscribe to topic "adc/uv_sensor" because the topic is modified inside the "publish" function to prepend the unique ID of your particular ESP8266. The prepended value is "ESP_" followed by the ESP's Chip ID, but with the hex values converted to lower case and any leading 0 removed. For example, the Chip ID for my module is 0B5A33, which means the actual topic for the UV sensor is "ESP_b5a33/adc/uv_sensor". You can determine the Chip ID for your module by printing it to the serial console in the setup() function:
+
+    Serial.println(ESP.getChipId());
