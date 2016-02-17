@@ -16,6 +16,6 @@ Thanks to Harrison Pace who found this out. [Check out Harrison's build here](ht
 
 * Seal any cable ports against moisture.
 
-* Place the ESPlant board somewhere outside of direct sunlight. The system charging at 38-39C, to protect the battery, so keeping it in direct sunlight will cause problems. Placing it in the shade, or even burying it, will help.
+* Place the ESPlant board somewhere outside of direct sunlight. Charging halts at 38-39C, to protect the battery, so keeping it in direct sunlight will cause problems. Placing it in the shade, or even burying it, will help.
 
 * Be mindful of excess humidity/condensation inside the box if it is sealed. Dessicant sachets from food products can help. These can be re-dried in a microwave oven.
