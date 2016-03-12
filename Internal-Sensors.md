@@ -10,7 +10,7 @@ For our Arduino sketches we're using Adafruit's ADXL345 sensor library.
 
 # BME280 Pressure Sensor
 
-The [BME280](http://www.bosch-sensortec.com/en/homepage/products_3/environmental_sensors_1/bme280/bme280_1) is an environmental temperature/humidity/barometric pressure sensor.
+The [BME280](http://www.bosch-sensortec.com/en/bst/products/all_products/bme280) is an environmental temperature/humidity/barometric pressure sensor.
 
 For our Arduino sketches we're using Adafruit's BME280 sensor library.
 
